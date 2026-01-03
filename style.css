@@ -1,0 +1,38 @@
+.head{
+    border: 300px;
+    margin-left: 300px;
+    font-size:2rem;
+    font: 900;
+}
+body{
+    background: linear-gradient(silver,skyblue);
+}
+.feb{
+    display: inline-block;
+}
+.jan{
+    display: inline-block;
+}
+.search{
+    width: 300px;
+    border-radius: 20px; 
+    margin-left: 350px;
+    padding-left: 30px;
+    height: 30px;
+    border: solid;
+    margin-bottom: 30px;
+}
+.table{
+    display: inline-block;
+    box-shadow: inherit;
+    vertical-align: top;
+
+}
+footer{
+    height: 20px;
+    text-align: center;
+   padding: 20px;
+    color: white;
+    background-color: rgb(3, 6, 47);
+    margin-top: 10px;
+}
